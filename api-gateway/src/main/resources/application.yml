@@ -1,0 +1,25 @@
+# ==================== API Gateway 主配置文件 ====================
+# 注意：具体环境配置请使用 application-dev.yml 或 application-prod.yml
+# 启动时指定: --spring.profiles.active=dev 或 prod
+
+# ==================== 服务器配置 ====================
+server:
+  port: 8081
+
+# ==================== Spring应用配置 ====================
+spring:
+  application:
+    name: api-gateway
+  
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:dev}  # 默认使用开发环境
+
+# ==================== Actuator配置 ====================
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: when-authorized

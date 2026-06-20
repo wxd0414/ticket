@@ -1,0 +1,108 @@
+# ==================== 生产环境配置 ====================
+server:
+  port: 8081
+
+spring:
+  application:
+    name: api-gateway
+  
+  # Nacos生产环境配置
+  cloud:
+    nacos:
+      discovery:
+        server-addr: ${NACOS_SERVER_ADDR:192.168.1.100:8848}
+        namespace: ${NACOS_NAMESPACE:prod}
+        group: DEFAULT_GROUP
+        cluster-name: DEFAULT
+        register-enabled: true
+    
+    gateway:
+      # 全局CORS配置（生产环境需要限制域名）
+      globalcors:
+        cors-configurations:
+          '[/**]':
+            allowed-origin-patterns: 
+              - https://your-domain.com
+              - https://www.your-domain.com
+            allowed-methods:
+              - GET
+              - POST
+              - PUT
+              - DELETE
+              - OPTIONS
+            allowed-headers: "*"
+            allow-credentials: true
+            max-age: 3600
+      
+      routes:
+        - id: base-service
+          uri: lb://base-service
+          predicates:
+            - Path=/api/auth/**
+          filters:
+            - StripPrefix=0
+            - name: RequestRateLimiter
+              args:
+                rate-limiter: "#{@authRateLimiter}"
+                key-resolver: "#{@ipKeyResolver}"
+        
+        - id: order-center
+          uri: lb://order-center
+          predicates:
+            - Path=/api/orders/**
+          filters:
+            - StripPrefix=0
+            - AddRequestHeader=X-Gateway-Source, API-GATEWAY
+            - AddRequestParameter=gateway, true
+            - name: RequestRateLimiter
+              args:
+                rate-limiter: "#{@orderRateLimiter}"
+                key-resolver: "#{@ipKeyResolver}"
+  
+  # Redis生产环境配置（哨兵模式示例）
+  data:
+    redis:
+      sentinel:
+        master: mymaster
+        nodes: 
+          - ${REDIS_SENTINEL_1:192.168.1.10:26379}
+          - ${REDIS_SENTINEL_2:192.168.1.11:26379}
+          - ${REDIS_SENTINEL_3:192.168.1.12:26379}
+        password: ${REDIS_PASSWORD:your-strong-password}
+      lettuce:
+        pool:
+          max-active: 50
+          max-idle: 20
+          min-idle: 5
+          max-wait: 3000
+      timeout: 3000
+
+# Actuator监控配置（生产环境需要安全控制）
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
+  endpoint:
+    health:
+      show-details: when-authorized
+  metrics:
+    export:
+      prometheus:
+        enabled: true
+
+# 日志配置（生产环境使用文件日志）
+logging:
+  level:
+    root: WARN
+    com.example.ticket.gateway: INFO
+    org.springframework.cloud.gateway: WARN
+  file:
+    name: /var/log/api-gateway/gateway.log
+  pattern:
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+  logback:
+    rollingpolicy:
+      max-file-size: 100MB
+      max-history: 30
+      total-size-cap: 10GB
