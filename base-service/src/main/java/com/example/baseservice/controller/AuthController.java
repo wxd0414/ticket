@@ -39,14 +39,11 @@ public class AuthController {
         
         User user = userService.register(username, password, nickname);
         
+        // 直接返回 User 对象,Jackson 会自动脱敏
         Map<String, Object> result = new HashMap<>();
         result.put("success", true);
         result.put("message", "注册成功");
-        result.put("data", Map.of(
-                "userId", user.getId(),
-                "username", user.getUsername(),
-                "nickname", user.getNickname()
-        ));
+        result.put("data", user);
         return ResponseEntity.ok(result);
     }
 
@@ -69,7 +66,7 @@ public class AuthController {
         Map<String, Object> result = new HashMap<>();
         result.put("success", true);
         result.put("message", "登录成功");
-        result.put("data", data);
+        result.put("data", data);  // Jackson会自动脱敏
         return ResponseEntity.ok(result);
     }
 
@@ -88,14 +85,9 @@ public class AuthController {
             return ResponseEntity.status(404).body(result);
         }
         
+        // 直接返回 User 对象,Jackson 会自动脱敏
         result.put("success", true);
-        result.put("data", Map.of(
-                "userId", user.getId(),
-                "username", user.getUsername(),
-                "nickname", user.getNickname() != null ? user.getNickname() : "",
-                "phone", user.getPhone() != null ? user.getPhone() : "",
-                "email", user.getEmail() != null ? user.getEmail() : ""
-        ));
+        result.put("data", user);
         return ResponseEntity.ok(result);
     }
 }

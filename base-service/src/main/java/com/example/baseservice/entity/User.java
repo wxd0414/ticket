@@ -1,6 +1,7 @@
 package com.example.baseservice.entity;
 
 import com.baomidou.mybatisplus.annotation.*;
+import com.example.baseservice.annotation.Desensitize;
 import lombok.Data;
 
 import java.io.Serializable;
@@ -17,18 +18,23 @@ public class User implements Serializable {
     private Long id;
 
     @TableField(value = "username")
+    @Desensitize(type = Desensitize.DesensitizeType.USERNAME)
     private String username;
 
     @TableField(value = "password")
+    @Desensitize(type = Desensitize.DesensitizeType.PASSWORD)
     private String password;
 
     @TableField(value = "nickname")
+    @Desensitize(type = Desensitize.DesensitizeType.NAME)
     private String nickname;
 
     @TableField(value = "phone")
+    @Desensitize(type = Desensitize.DesensitizeType.PHONE)
     private String phone;
 
     @TableField(value = "email")
+    @Desensitize(type = Desensitize.DesensitizeType.EMAIL)
     private String email;
 
     @TableField(value = "create_time", fill = FieldFill.INSERT)

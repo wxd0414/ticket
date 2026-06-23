@@ -1,5 +1,6 @@
 package com.example.ticket.gateway.filter;
 
+import com.example.ticket.gateway.util.DesensitizationUtil;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.cloud.gateway.filter.GatewayFilterChain;
 import org.springframework.cloud.gateway.filter.GlobalFilter;
@@ -56,11 +57,16 @@ public class LoggingGlobalFilter implements GlobalFilter, Ordered {
                 headers.getFirst("User-Agent")
         );
         
-        // 记录关键请求头
+        // 记录关键请求头(对敏感信息进行脱敏)
         if (log.isDebugEnabled()) {
             log.debug("请求头信息:");
             headers.forEach((key, value) -> {
-                log.debug("  {} = {}", key, value);
+                String displayValue = value.toString();
+                // 对 Authorization 头进行脱敏
+                if ("Authorization".equalsIgnoreCase(key)) {
+                    displayValue = DesensitizationUtil.desensitizeAuthHeader(value.toString());
+                }
+                log.debug("  {} = {}", key, displayValue);
             });
         }
         

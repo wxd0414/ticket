@@ -185,8 +185,8 @@ const handleLogin = async () => {
       localStorage.setItem('token', res.data.token)
       localStorage.setItem('userInfo', JSON.stringify({
         userId: res.data.userId,
-        username: res.data.username,
-        nickname: res.data.nickname
+        username: res.data.user?.username || '',  // 从 user 对象中获取
+        nickname: res.data.user?.nickname || ''   // 从 user 对象中获取
       }))
 
       ElMessage.success('登录成功')
