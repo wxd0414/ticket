@@ -1,6 +1,7 @@
 package com.example.ticket.order.service;
 
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
+import com.example.ticket.order.cache.OrderCacheService;
 import com.example.ticket.order.entity.Order;
 import com.example.ticket.order.mapper.OrderMapper;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -12,13 +13,16 @@ import java.time.format.DateTimeFormatter;
 import java.util.List;
 
 /**
- * 订单服务类
+ * 订单服务类（集成多层缓存）
  */
 @Service
 public class OrderService {
 
     @Autowired
     private OrderMapper orderMapper;
+    
+    @Autowired
+    private OrderCacheService orderCacheService;
 
     /**
      * 创建订单
@@ -33,32 +37,37 @@ public class OrderService {
         order.setUpdateTime(LocalDateTime.now());
         
         orderMapper.insert(order);
+        
+        // 预热缓存
+        orderCacheService.warmupOrderCache(order);
+        
         return order;
     }
 
     /**
-     * 根据ID查询订单
+     * 根据ID查询订单（带缓存）
      */
     public Order getOrderById(Long id) {
-        return orderMapper.selectById(id);
+        Order order = orderMapper.selectById(id);
+        if (order != null && order.getOrderNo() != null) {
+            // 将订单加入缓存
+            orderCacheService.warmupOrderCache(order);
+        }
+        return order;
     }
 
     /**
-     * 根据订单号查询订单
+     * 根据订单号查询订单（带缓存）
      */
     public Order getByOrderNo(String orderNo) {
-        LambdaQueryWrapper<Order> wrapper = new LambdaQueryWrapper<>();
-        wrapper.eq(Order::getOrderNo, orderNo);
-        return orderMapper.selectOne(wrapper);
+        return orderCacheService.getOrderWithCache(orderNo);
     }
 
     /**
-     * 根据用户ID查询订单列表
+     * 根据用户ID查询订单列表（带缓存）
      */
     public List<Order> getOrdersByUserId(Long userId) {
-        LambdaQueryWrapper<Order> wrapper = new LambdaQueryWrapper<>();
-        wrapper.eq(Order::getUserId, userId);
-        return orderMapper.selectList(wrapper);
+        return orderCacheService.getUserOrdersWithCache(String.valueOf(userId));
     }
 
     /**
@@ -133,39 +142,78 @@ public class OrderService {
     }
 
     /**
-     * 取消订单
+     * 取消订单（清除缓存）
      */
     public Order cancelOrder(Long id) {
-        Order order = new Order();
-        order.setId(id);
-        order.setStatus(2);
-        order.setUpdateTime(LocalDateTime.now());
-        orderMapper.updateById(order);
-        return orderMapper.selectById(id);
+        Order order = orderMapper.selectById(id);
+        if (order != null) {
+            Order updateOrder = new Order();
+            updateOrder.setId(id);
+            updateOrder.setStatus(2);
+            updateOrder.setUpdateTime(LocalDateTime.now());
+            orderMapper.updateById(updateOrder);
+            
+            // 清除缓存
+            if (order.getOrderNo() != null) {
+                orderCacheService.invalidateOrderCache(order.getOrderNo());
+            }
+            if (order.getUserId() != null) {
+                orderCacheService.invalidateUserOrdersCache(String.valueOf(order.getUserId()));
+            }
+            
+            return orderMapper.selectById(id);
+        }
+        return null;
     }
 
     /**
-     * 支付订单
+     * 支付订单（清除缓存）
      */
     public Order payOrder(Long id) {
-        Order order = new Order();
-        order.setId(id);
-        order.setStatus(1);
-        order.setUpdateTime(LocalDateTime.now());
-        orderMapper.updateById(order);
-        return orderMapper.selectById(id);
+        Order order = orderMapper.selectById(id);
+        if (order != null) {
+            Order updateOrder = new Order();
+            updateOrder.setId(id);
+            updateOrder.setStatus(1);
+            updateOrder.setUpdateTime(LocalDateTime.now());
+            orderMapper.updateById(updateOrder);
+            
+            // 清除缓存
+            if (order.getOrderNo() != null) {
+                orderCacheService.invalidateOrderCache(order.getOrderNo());
+            }
+            if (order.getUserId() != null) {
+                orderCacheService.invalidateUserOrdersCache(String.valueOf(order.getUserId()));
+            }
+            
+            return orderMapper.selectById(id);
+        }
+        return null;
     }
 
     /**
-     * 完成订单
+     * 完成订单（清除缓存）
      */
     public Order completeOrder(Long id) {
-        Order order = new Order();
-        order.setId(id);
-        order.setStatus(3);
-        order.setUpdateTime(LocalDateTime.now());
-        orderMapper.updateById(order);
-        return orderMapper.selectById(id);
+        Order order = orderMapper.selectById(id);
+        if (order != null) {
+            Order updateOrder = new Order();
+            updateOrder.setId(id);
+            updateOrder.setStatus(3);
+            updateOrder.setUpdateTime(LocalDateTime.now());
+            orderMapper.updateById(updateOrder);
+            
+            // 清除缓存
+            if (order.getOrderNo() != null) {
+                orderCacheService.invalidateOrderCache(order.getOrderNo());
+            }
+            if (order.getUserId() != null) {
+                orderCacheService.invalidateUserOrdersCache(String.valueOf(order.getUserId()));
+            }
+            
+            return orderMapper.selectById(id);
+        }
+        return null;
     }
 
     /**

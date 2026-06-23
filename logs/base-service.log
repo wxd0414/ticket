@@ -617,3 +617,305 @@ This generated password is for development use only. Your security configuration
 2026-06-23T12:49:01.092+08:00  INFO 4380 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closing ...
 2026-06-23T12:49:01.098+08:00 DEBUG 4380 --- [base-service] [SpringApplicationShutdownHook] druid.sql.Statement                      : {conn-10005, pstmt-20006} closed
 2026-06-23T12:49:01.099+08:00  INFO 4380 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closed
+2026-06-23T12:49:07.088+08:00  INFO 13908 --- [base-service] [main] c.e.baseservice.BaseServiceApplication   : Starting BaseServiceApplication using Java 17 with PID 13908 (D:\project\ticket\base-service\target\classes started by Administrator in D:\project\ticket)
+2026-06-23T12:49:07.090+08:00 DEBUG 13908 --- [base-service] [main] c.e.baseservice.BaseServiceApplication   : Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-06-23T12:49:07.091+08:00  INFO 13908 --- [base-service] [main] c.e.baseservice.BaseServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-06-23T12:49:07.871+08:00 DEBUG 13908 --- [base-service] [main] c.b.m.a.MybatisPlusAutoConfiguration     : Searching for mappers annotated with @Mapper
+2026-06-23T12:49:07.871+08:00 DEBUG 13908 --- [base-service] [main] c.b.m.a.MybatisPlusAutoConfiguration     : Using auto-configuration base package 'com.example.baseservice'
+2026-06-23T12:49:08.084+08:00  INFO 13908 --- [base-service] [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=21a32965-1c56-3832-bff3-831919b92d8a
+2026-06-23T12:49:08.345+08:00  WARN 13908 --- [base-service] [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-06-23T12:49:08.350+08:00  WARN 13908 --- [base-service] [main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-06-23T12:49:08.589+08:00  INFO 13908 --- [base-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2026-06-23T12:49:08.592+08:00  INFO 13908 --- [base-service] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.0] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+2026-06-23T12:49:08.592+08:00  INFO 13908 --- [base-service] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.0] using APR version [1.7.4].
+2026-06-23T12:49:08.598+08:00  INFO 13908 --- [base-service] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+2026-06-23T12:49:08.607+08:00  INFO 13908 --- [base-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-23T12:49:08.608+08:00  INFO 13908 --- [base-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-06-23T12:49:08.683+08:00  INFO 13908 --- [base-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-23T12:49:08.683+08:00  INFO 13908 --- [base-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1542 ms
+2026-06-23T12:49:08.788+08:00  INFO 13908 --- [base-service] [main] c.a.d.s.b.a.DruidDataSourceAutoConfigure : Init DruidDataSource
+2026-06-23T12:49:09.236+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.Statement                      : {conn-10001, stmt-20000} created
+2026-06-23T12:49:09.469+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.Statement                      : {conn-10001, stmt-20000, rs-50000} query executed. 231.4542 millis. SELECT 1
+2026-06-23T12:49:09.469+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.ResultSet                      : {conn-10001, stmt-20000, rs-50000} open
+2026-06-23T12:49:09.471+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.ResultSet                      : {conn-10001, stmt-20000, rs-50000} Header: [1]
+2026-06-23T12:49:09.471+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.ResultSet                      : {conn-10001, stmt-20000, rs-50000} closed
+2026-06-23T12:49:09.471+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.Statement                      : {conn-10001, stmt-20000} closed
+2026-06-23T12:49:09.479+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.Statement                      : {conn-10002, stmt-20001} created
+2026-06-23T12:49:09.480+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.Statement                      : {conn-10002, stmt-20001, rs-50001} query executed. 0.8672 millis. SELECT 1
+2026-06-23T12:49:09.480+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.ResultSet                      : {conn-10002, stmt-20001, rs-50001} open
+2026-06-23T12:49:09.480+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.ResultSet                      : {conn-10002, stmt-20001, rs-50001} Header: [1]
+2026-06-23T12:49:09.480+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.ResultSet                      : {conn-10002, stmt-20001, rs-50001} closed
+2026-06-23T12:49:09.481+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.Statement                      : {conn-10002, stmt-20001} closed
+2026-06-23T12:49:09.489+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.Statement                      : {conn-10003, stmt-20002} created
+2026-06-23T12:49:09.490+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.Statement                      : {conn-10003, stmt-20002, rs-50002} query executed. 0.6605 millis. SELECT 1
+2026-06-23T12:49:09.490+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.ResultSet                      : {conn-10003, stmt-20002, rs-50002} open
+2026-06-23T12:49:09.490+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.ResultSet                      : {conn-10003, stmt-20002, rs-50002} Header: [1]
+2026-06-23T12:49:09.490+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.ResultSet                      : {conn-10003, stmt-20002, rs-50002} closed
+2026-06-23T12:49:09.490+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.Statement                      : {conn-10003, stmt-20002} closed
+2026-06-23T12:49:09.497+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.Statement                      : {conn-10004, stmt-20003} created
+2026-06-23T12:49:09.499+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.Statement                      : {conn-10004, stmt-20003, rs-50003} query executed. 0.9415 millis. SELECT 1
+2026-06-23T12:49:09.499+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.ResultSet                      : {conn-10004, stmt-20003, rs-50003} open
+2026-06-23T12:49:09.499+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.ResultSet                      : {conn-10004, stmt-20003, rs-50003} Header: [1]
+2026-06-23T12:49:09.499+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.ResultSet                      : {conn-10004, stmt-20003, rs-50003} closed
+2026-06-23T12:49:09.499+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.Statement                      : {conn-10004, stmt-20003} closed
+2026-06-23T12:49:09.506+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.Statement                      : {conn-10005, stmt-20004} created
+2026-06-23T12:49:09.507+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.Statement                      : {conn-10005, stmt-20004, rs-50004} query executed. 0.6012 millis. SELECT 1
+2026-06-23T12:49:09.507+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.ResultSet                      : {conn-10005, stmt-20004, rs-50004} open
+2026-06-23T12:49:09.507+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.ResultSet                      : {conn-10005, stmt-20004, rs-50004} Header: [1]
+2026-06-23T12:49:09.508+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.ResultSet                      : {conn-10005, stmt-20004, rs-50004} closed
+2026-06-23T12:49:09.508+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.Statement                      : {conn-10005, stmt-20004} closed
+2026-06-23T12:49:09.512+08:00  INFO 13908 --- [base-service] [main] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-06-23T12:49:09.547+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.Statement                      : {conn-10005, stmt-20005} created
+2026-06-23T12:49:09.577+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.Statement                      : {conn-10005, stmt-20005} executed. 29.497 millis. CREATE TABLE IF NOT EXISTS `t_user` ( `id` BIGINT NOT NULL COMMENT '主键ID', `username` VARCHAR(50) NOT NULL COMMENT '用户名', `password` VARCHAR(255) NOT NULL COMMENT '密码(BCrypt加密)', `nickname` VARCHAR(50) DEFAULT NULL COMMENT '昵称', `phone` VARCHAR(20) DEFAULT NULL COMMENT '手机号', `email` VARCHAR(100) DEFAULT NULL COMMENT '邮箱', `create_time` DATETIME NOT NULL COMMENT '创建时间', `update_time` DATETIME DEFAULT NULL COMMENT '更新时间', `deleted` TINYINT NOT NULL DEFAULT 0 COMMENT '逻辑删除(0-未删除,1-已删除)', PRIMARY KEY (`id`), UNIQUE KEY `uk_username` (`username`) ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='用户表'
+2026-06-23T12:49:09.577+08:00 DEBUG 13908 --- [base-service] [main] druid.sql.Statement                      : {conn-10005, stmt-20005} closed
+2026-06-23T12:49:09.664+08:00 DEBUG 13908 --- [base-service] [main] c.b.m.e.s.MybatisSqlSessionFactoryBean   : Property 'mapperLocations' was not specified.
+2026-06-23T12:49:09.695+08:00 DEBUG 13908 --- [base-service] [main] c.b.mybatisplus.core.toolkit.Sequence    : Initialization Sequence datacenterId:20 workerId:1
+2026-06-23T12:49:09.974+08:00  WARN 13908 --- [base-service] [main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: dfc67951-909a-4fab-8218-03c4983caaee
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-23T12:49:10.266+08:00  INFO 13908 --- [base-service] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@3460e4ed, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2efcc0b3, org.springframework.security.web.context.SecurityContextHolderFilter@7d7d8911, org.springframework.security.web.header.HeaderWriterFilter@4b336cc8, org.springframework.web.filter.CorsFilter@4a453f8d, org.springframework.security.web.authentication.logout.LogoutFilter@5503c7d, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4ffe3d42, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6cd7f381, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@60a6840c, org.springframework.security.web.session.SessionManagementFilter@75a9cc24, org.springframework.security.web.access.ExceptionTranslationFilter@6ea3a513, org.springframework.security.web.access.intercept.AuthorizationFilter@36a58466]
+2026-06-23T12:49:10.859+08:00 DEBUG 13908 --- [base-service] [main] c.b.m.a.MybatisPlusAutoConfiguration     : Not found configuration for registering mapper bean using @MapperScan, MapperFactoryBean and MapperScannerConfigurer.
+2026-06-23T12:49:11.182+08:00  WARN 13908 --- [base-service] [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-06-23T12:49:11.255+08:00  INFO 13908 --- [base-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path ''
+2026-06-23T12:49:11.266+08:00  INFO 13908 --- [base-service] [main] com.alibaba.nacos.client.naming          : initializer namespace from ans.namespace attribute : null
+2026-06-23T12:49:11.267+08:00  INFO 13908 --- [base-service] [main] com.alibaba.nacos.client.naming          : initializer namespace from ALIBABA_ALIWARE_NAMESPACE attribute :null
+2026-06-23T12:49:11.268+08:00  INFO 13908 --- [base-service] [main] com.alibaba.nacos.client.naming          : initializer namespace from namespace attribute :null
+2026-06-23T12:49:11.275+08:00  INFO 13908 --- [base-service] [Thread-3] c.a.n.c.a.r.identify.CredentialWatcher   : null No credential found
+2026-06-23T12:49:11.289+08:00  INFO 13908 --- [base-service] [main] com.alibaba.nacos.client.naming          : FailoverDataSource type is class com.alibaba.nacos.client.naming.backups.datasource.DiskFailoverDataSource
+2026-06-23T12:49:11.302+08:00  INFO 13908 --- [base-service] [main] c.alibaba.nacos.client.utils.ParamUtil   : [settings] [req-serv] nacos-server port:8848
+2026-06-23T12:49:11.303+08:00  INFO 13908 --- [base-service] [main] c.alibaba.nacos.client.utils.ParamUtil   : [settings] [http-client] connect timeout:1000
+2026-06-23T12:49:11.304+08:00  INFO 13908 --- [base-service] [main] c.alibaba.nacos.client.utils.ParamUtil   : PER_TASK_CONFIG_SIZE: 3000.0
+2026-06-23T12:49:11.308+08:00  INFO 13908 --- [base-service] [main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.impl.NacosClientAuthServiceImpl success.
+2026-06-23T12:49:11.308+08:00  INFO 13908 --- [base-service] [main] c.a.n.p.a.s.c.ClientAuthPluginManager    : [ClientAuthPluginManager] Load ClientAuthService com.alibaba.nacos.client.auth.ram.RamClientAuthServiceImpl success.
+2026-06-23T12:49:11.318+08:00  INFO 13908 --- [base-service] [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 43f8f240-39f8-4179-b213-7bcebcb71fa2
+2026-06-23T12:49:11.338+08:00  INFO 13908 --- [base-service] [main] com.alibaba.nacos.client.naming          : Create naming rpc client for uuid->43f8f240-39f8-4179-b213-7bcebcb71fa2
+2026-06-23T12:49:11.339+08:00  INFO 13908 --- [base-service] [main] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2026-06-23T12:49:11.339+08:00  INFO 13908 --- [base-service] [main] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2026-06-23T12:49:11.339+08:00  INFO 13908 --- [base-service] [main] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2026-06-23T12:49:11.341+08:00  INFO 13908 --- [base-service] [main] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Try to connect to server on start up, server: {serverIp = '192.168.228.125', server main port = 8848}
+2026-06-23T12:49:11.386+08:00  INFO 13908 --- [base-service] [main] c.a.n.c.remote.client.grpc.GrpcClient    : grpc client connection server:192.168.228.125 ip,serverPort:9848,grpcTslConfig:{"sslProvider":"","enableTls":false,"mutualAuthEnable":false,"trustAll":false}
+2026-06-23T12:49:12.494+08:00  INFO 13908 --- [base-service] [main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to get current node abilities...
+2026-06-23T12:49:12.496+08:00  INFO 13908 --- [base-service] [main] c.a.n.c.a.AbstractAbilityControlManager  : Ready to initialize current node abilities, support modes: [SDK_CLIENT]
+2026-06-23T12:49:12.497+08:00  INFO 13908 --- [base-service] [main] c.a.n.c.a.AbstractAbilityControlManager  : Initialize current abilities finish...
+2026-06-23T12:49:12.498+08:00  INFO 13908 --- [base-service] [main] c.a.n.c.a.d.NacosAbilityManagerHolder    : [AbilityControlManager] Successfully initialize AbilityControlManager
+2026-06-23T12:49:12.541+08:00  INFO 13908 --- [base-service] [main] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Success to connect to server [192.168.228.125:8848] on start up, connectionId = 1782190152862_192.168.228.1_50981
+2026-06-23T12:49:12.542+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.0] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Notify connected event to listeners.
+2026-06-23T12:49:12.542+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.0] com.alibaba.nacos.client.naming          : Grpc connection connect
+2026-06-23T12:49:12.542+08:00  INFO 13908 --- [base-service] [main] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2026-06-23T12:49:12.543+08:00  INFO 13908 --- [base-service] [main] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$1147/0x00000008013e14e8
+2026-06-23T12:49:12.545+08:00  INFO 13908 --- [base-service] [main] com.alibaba.nacos.client.naming          : [REGISTER-SERVICE] public registering service base-service with instance Instance{instanceId='null', ip='192.168.2.2', port=8082, weight=1.0, healthy=true, enabled=true, ephemeral=true, clusterName='DEFAULT', serviceName='null', metadata={preserved.heart.beat.timeout=15000, IPv6=null, preserved.register.source=SPRING_CLOUD, preserved.heart.beat.interval=5000}}
+2026-06-23T12:49:12.585+08:00  INFO 13908 --- [base-service] [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP base-service 192.168.2.2:8082 register finished
+2026-06-23T12:49:12.811+08:00  INFO 13908 --- [base-service] [main] c.e.baseservice.BaseServiceApplication   : Started BaseServiceApplication in 6.434 seconds (process running for 7.074)
+2026-06-23T12:49:12.814+08:00 DEBUG 13908 --- [base-service] [main] c.b.m.a.DdlApplicationRunner             :   ...  DDL start create  ...  
+2026-06-23T12:49:12.814+08:00 DEBUG 13908 --- [base-service] [main] c.b.m.a.DdlApplicationRunner             :   ...  DDL end create  ...  
+2026-06-23T12:49:55.526+08:00  INFO 13908 --- [base-service] [http-nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-23T12:49:55.527+08:00  INFO 13908 --- [base-service] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-23T12:49:55.529+08:00  INFO 13908 --- [base-service] [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-06-23T12:49:55.755+08:00 DEBUG 13908 --- [base-service] [http-nio-8082-exec-1] c.e.b.mapper.UserMapper.selectList       : ==>  Preparing: SELECT id,username,password,nickname,phone,email,create_time,update_time,deleted FROM t_user WHERE deleted=0 AND (username = ?)
+2026-06-23T12:49:55.830+08:00 DEBUG 13908 --- [base-service] [http-nio-8082-exec-1] druid.sql.Statement                      : {conn-10005, pstmt-20006} created. SELECT  id,username,password,nickname,phone,email,create_time,update_time,deleted  FROM t_user  WHERE deleted=0     AND (username = ?)
+2026-06-23T12:49:55.850+08:00 DEBUG 13908 --- [base-service] [http-nio-8082-exec-1] c.e.b.mapper.UserMapper.selectList       : ==> Parameters: wangxiangdong(String)
+2026-06-23T12:49:55.851+08:00 DEBUG 13908 --- [base-service] [http-nio-8082-exec-1] druid.sql.Statement                      : {conn-10005, pstmt-20006} Parameters : [wangxiangdong]
+2026-06-23T12:49:55.851+08:00 DEBUG 13908 --- [base-service] [http-nio-8082-exec-1] druid.sql.Statement                      : {conn-10005, pstmt-20006} Types : [VARCHAR]
+2026-06-23T12:49:55.853+08:00 DEBUG 13908 --- [base-service] [http-nio-8082-exec-1] druid.sql.Statement                      : {conn-10005, pstmt-20006} executed. 2.8441 millis. SELECT  id,username,password,nickname,phone,email,create_time,update_time,deleted  FROM t_user  WHERE deleted=0     AND (username = ?)
+2026-06-23T12:49:55.853+08:00 DEBUG 13908 --- [base-service] [http-nio-8082-exec-1] druid.sql.ResultSet                      : {conn-10005, pstmt-20006, rs-50005} open
+2026-06-23T12:49:55.853+08:00 DEBUG 13908 --- [base-service] [http-nio-8082-exec-1] druid.sql.ResultSet                      : {conn-10005, pstmt-20006, rs-50005} Header: [id, username, password, nickname, phone, email, create_time, update_time, deleted]
+2026-06-23T12:49:55.872+08:00 DEBUG 13908 --- [base-service] [http-nio-8082-exec-1] druid.sql.ResultSet                      : {conn-10005, pstmt-20006, rs-50005} Result: [2069272630408069122, wangxiangdong, $2a$10$uBCRSWzXdlACoDg73bAZYOvy1iMNIXxZs7jNJ.a3l78HZLqQqHFTu, 一路向东, null, null, 2026-06-23 12:13:35.0, 2026-06-23 12:13:35.0, 0]
+2026-06-23T12:49:55.878+08:00 DEBUG 13908 --- [base-service] [http-nio-8082-exec-1] c.e.b.mapper.UserMapper.selectList       : <==      Total: 1
+2026-06-23T12:49:55.878+08:00 DEBUG 13908 --- [base-service] [http-nio-8082-exec-1] druid.sql.ResultSet                      : {conn-10005, pstmt-20006, rs-50005} closed
+2026-06-23T12:49:55.882+08:00 DEBUG 13908 --- [base-service] [http-nio-8082-exec-1] druid.sql.Statement                      : {conn-10005, pstmt-20006} clearParameters. 
+2026-06-23T12:49:55.882+08:00 DEBUG 13908 --- [base-service] [http-nio-8082-exec-1] druid.sql.Statement                      : {conn-10005, stmt-20006} clearBatch. 
+2026-06-23T12:49:56.104+08:00  INFO 13908 --- [base-service] [http-nio-8082-exec-1] c.e.baseservice.service.UserService      : 用户登录成功: username=w***********g, nickname=一**东, userId=2069272630408069122
+2026-06-23T12:49:56.133+08:00 DEBUG 13908 --- [base-service] [http-nio-8082-exec-1] c.e.b.s.DesensitizationSerializer        : [脱敏序列化] 原始值: wangxiangdong, 类型: USERNAME
+2026-06-23T12:49:56.134+08:00 DEBUG 13908 --- [base-service] [http-nio-8082-exec-1] c.e.b.s.DesensitizationSerializer        : [脱敏序列化] 脱敏后: w***g
+2026-06-23T12:49:56.134+08:00 DEBUG 13908 --- [base-service] [http-nio-8082-exec-1] c.e.b.s.DesensitizationSerializer        : [脱敏序列化] 原始值: $2a$10$uBCRSWzXdlACoDg73bAZYOvy1iMNIXxZs7jNJ.a3l78HZLqQqHFTu, 类型: PASSWORD
+2026-06-23T12:49:56.135+08:00 DEBUG 13908 --- [base-service] [http-nio-8082-exec-1] c.e.b.s.DesensitizationSerializer        : [脱敏序列化] 脱敏后: ***
+2026-06-23T12:49:56.135+08:00 DEBUG 13908 --- [base-service] [http-nio-8082-exec-1] c.e.b.s.DesensitizationSerializer        : [脱敏序列化] 原始值: 一路向东, 类型: NAME
+2026-06-23T12:49:56.135+08:00 DEBUG 13908 --- [base-service] [http-nio-8082-exec-1] c.e.b.s.DesensitizationSerializer        : [脱敏序列化] 脱敏后: 一**东
+2026-06-23T12:50:04.809+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Server healthy check fail, currentConnection = 1782190152862_192.168.228.1_50981
+2026-06-23T12:50:04.810+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2026-06-23T12:50:04.810+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] c.a.n.c.remote.client.grpc.GrpcClient    : grpc client connection server:192.168.228.125 ip,serverPort:9848,grpcTslConfig:{"sslProvider":"","enableTls":false,"mutualAuthEnable":false,"trustAll":false}
+2026-06-23T12:50:07.821+08:00 ERROR 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.228.125 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 9 milliseconds, 759700 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@2adc8094[status=PENDING, info=[GrpcFuture{clientCall=PendingCall{realCall=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@755f3230, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@d57f55f, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@58b3be3f}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:531) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:243) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:367) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:502) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$1(RpcClient.java:329) ~[nacos-client-2.3.2.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+
+2026-06-23T12:50:07.929+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] c.a.n.c.remote.client.grpc.GrpcClient    : grpc client connection server:192.168.228.125 ip,serverPort:9848,grpcTslConfig:{"sslProvider":"","enableTls":false,"mutualAuthEnable":false,"trustAll":false}
+2026-06-23T12:50:10.944+08:00 ERROR 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.228.125 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 13 milliseconds, 43200 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@5e28d63a[status=PENDING, info=[GrpcFuture{clientCall=PendingCall{realCall=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@755f3230, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@d57f55f, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@58b3be3f}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:531) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:243) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:367) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:502) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$1(RpcClient.java:329) ~[nacos-client-2.3.2.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+
+2026-06-23T12:50:10.945+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Fail to connect server, after trying 1 times, last try server is {serverIp = '192.168.228.125', server main port = 8848}, error = unknown
+2026-06-23T12:50:11.148+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] c.a.n.c.remote.client.grpc.GrpcClient    : grpc client connection server:192.168.228.125 ip,serverPort:9848,grpcTslConfig:{"sslProvider":"","enableTls":false,"mutualAuthEnable":false,"trustAll":false}
+2026-06-23T12:50:14.159+08:00 ERROR 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.228.125 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 8 milliseconds, 847700 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@2e77fdeb[status=PENDING, info=[GrpcFuture{clientCall=PendingCall{realCall=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@755f3230, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@d57f55f, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@58b3be3f}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:531) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:243) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:367) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:502) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$1(RpcClient.java:329) ~[nacos-client-2.3.2.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+
+2026-06-23T12:50:14.160+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Fail to connect server, after trying 2 times, last try server is {serverIp = '192.168.228.125', server main port = 8848}, error = unknown
+2026-06-23T12:50:14.469+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] c.a.n.c.remote.client.grpc.GrpcClient    : grpc client connection server:192.168.228.125 ip,serverPort:9848,grpcTslConfig:{"sslProvider":"","enableTls":false,"mutualAuthEnable":false,"trustAll":false}
+2026-06-23T12:50:17.475+08:00 ERROR 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.228.125 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 4 milliseconds, 916500 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@20a835ad[status=PENDING, info=[GrpcFuture{clientCall=PendingCall{realCall=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@755f3230, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@d57f55f, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@58b3be3f}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:531) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:243) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:367) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:502) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$1(RpcClient.java:329) ~[nacos-client-2.3.2.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+
+2026-06-23T12:50:17.476+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Fail to connect server, after trying 3 times, last try server is {serverIp = '192.168.228.125', server main port = 8848}, error = unknown
+2026-06-23T12:50:17.889+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] c.a.n.c.remote.client.grpc.GrpcClient    : grpc client connection server:192.168.228.125 ip,serverPort:9848,grpcTslConfig:{"sslProvider":"","enableTls":false,"mutualAuthEnable":false,"trustAll":false}
+2026-06-23T12:50:20.905+08:00 ERROR 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.228.125 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 14 milliseconds, 715400 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@2079aee2[status=PENDING, info=[GrpcFuture{clientCall=PendingCall{realCall=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@755f3230, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@d57f55f, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@58b3be3f}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:531) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:243) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:367) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:502) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$1(RpcClient.java:329) ~[nacos-client-2.3.2.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+
+2026-06-23T12:50:20.906+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Fail to connect server, after trying 4 times, last try server is {serverIp = '192.168.228.125', server main port = 8848}, error = unknown
+2026-06-23T12:50:21.411+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] c.a.n.c.remote.client.grpc.GrpcClient    : grpc client connection server:192.168.228.125 ip,serverPort:9848,grpcTslConfig:{"sslProvider":"","enableTls":false,"mutualAuthEnable":false,"trustAll":false}
+2026-06-23T12:50:24.413+08:00 ERROR 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.228.125 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 165400 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@3e99173f[status=PENDING, info=[GrpcFuture{clientCall=PendingCall{realCall=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@755f3230, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@d57f55f, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@58b3be3f}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:531) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:243) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:367) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:502) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$1(RpcClient.java:329) ~[nacos-client-2.3.2.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+
+2026-06-23T12:50:24.415+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Fail to connect server, after trying 5 times, last try server is {serverIp = '192.168.228.125', server main port = 8848}, error = unknown
+2026-06-23T12:50:25.017+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] c.a.n.c.remote.client.grpc.GrpcClient    : grpc client connection server:192.168.228.125 ip,serverPort:9848,grpcTslConfig:{"sslProvider":"","enableTls":false,"mutualAuthEnable":false,"trustAll":false}
+2026-06-23T12:50:28.023+08:00 ERROR 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.228.125 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 4 milliseconds, 964000 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@7610a0a3[status=PENDING, info=[GrpcFuture{clientCall=PendingCall{realCall=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@755f3230, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@d57f55f, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@58b3be3f}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:531) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:243) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:367) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:502) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$1(RpcClient.java:329) ~[nacos-client-2.3.2.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+
+2026-06-23T12:50:28.024+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Fail to connect server, after trying 6 times, last try server is {serverIp = '192.168.228.125', server main port = 8848}, error = unknown
+2026-06-23T12:50:28.736+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] c.a.n.c.remote.client.grpc.GrpcClient    : grpc client connection server:192.168.228.125 ip,serverPort:9848,grpcTslConfig:{"sslProvider":"","enableTls":false,"mutualAuthEnable":false,"trustAll":false}
+2026-06-23T12:50:31.739+08:00 ERROR 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.228.125 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 945000 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@234767d3[status=PENDING, info=[GrpcFuture{clientCall=PendingCall{realCall=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@755f3230, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@d57f55f, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@58b3be3f}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:531) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:243) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:367) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:502) ~[nacos-client-2.3.2.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.lambda$start$1(RpcClient.java:329) ~[nacos-client-2.3.2.jar:na]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264) ~[na:na]
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:833) ~[na:na]
+
+2026-06-23T12:50:31.739+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Fail to connect server, after trying 7 times, last try server is {serverIp = '192.168.228.125', server main port = 8848}, error = unknown
+2026-06-23T12:50:32.462+08:00  INFO 13908 --- [base-service] [nacos-grpc-client-executor-192.168.228.125-41] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Receive server push request, request = ClientDetectionRequest, requestId = 13
+2026-06-23T12:50:32.462+08:00  INFO 13908 --- [base-service] [nacos-grpc-client-executor-192.168.228.125-41] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Ack server push request, request = ClientDetectionRequest, requestId = 13
+2026-06-23T12:50:32.545+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] c.a.n.c.remote.client.grpc.GrpcClient    : grpc client connection server:192.168.228.125 ip,serverPort:9848,grpcTslConfig:{"sslProvider":"","enableTls":false,"mutualAuthEnable":false,"trustAll":false}
+2026-06-23T12:50:32.727+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Success to connect a server [192.168.228.125:8848], connectionId = 1782190233099_192.168.228.1_51128
+2026-06-23T12:50:32.727+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Abandon prev connection, server is 192.168.228.125:8848, connectionId is 1782190152862_192.168.228.1_50981
+2026-06-23T12:50:32.727+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.1] com.alibaba.nacos.common.remote.client   : Close current connection 1782190152862_192.168.228.1_50981
+2026-06-23T12:50:32.728+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.0] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Notify disconnected event to listeners
+2026-06-23T12:50:32.728+08:00  WARN 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.0] com.alibaba.nacos.client.naming          : Grpc connection disconnect, mark to redo
+2026-06-23T12:50:32.728+08:00  WARN 13908 --- [base-service] [nacos-grpc-client-executor-192.168.228.125-43] c.a.n.c.remote.client.grpc.GrpcClient    : [1782190152862_192.168.228.1_50981]Ignore error event,isRunning:true,isAbandon=true
+2026-06-23T12:50:32.729+08:00  WARN 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.0] com.alibaba.nacos.client.naming          : mark to redo completed
+2026-06-23T12:50:32.729+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.0] com.alibaba.nacos.common.remote.client   : [43f8f240-39f8-4179-b213-7bcebcb71fa2] Notify connected event to listeners.
+2026-06-23T12:50:32.729+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.remote.worker.0] com.alibaba.nacos.client.naming          : Grpc connection connect
+2026-06-23T12:50:35.519+08:00  INFO 13908 --- [base-service] [com.alibaba.nacos.client.naming.grpc.redo.0] com.alibaba.nacos.client.naming          : Redo instance operation REGISTER for DEFAULT_GROUP@@base-service
+2026-06-23T12:56:51.105+08:00  WARN 13908 --- [base-service] [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+2026-06-23T12:56:51.105+08:00  WARN 13908 --- [base-service] [Thread-7] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+2026-06-23T12:56:51.106+08:00  WARN 13908 --- [base-service] [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+2026-06-23T12:56:51.106+08:00  WARN 13908 --- [base-service] [Thread-7] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+2026-06-23T12:56:51.127+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+2026-06-23T12:56:51.127+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : [DEREGISTER-SERVICE] public deregistering service base-service with instance: Instance{instanceId='null', ip='192.168.2.2', port=8082, weight=1.0, healthy=true, enabled=true, ephemeral=true, clusterName='DEFAULT', serviceName='null', metadata={}}
+2026-06-23T12:56:51.255+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+2026-06-23T12:56:51.256+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : com.alibaba.nacos.client.naming.cache.ServiceInfoHolder do shutdown begin
+2026-06-23T12:56:51.256+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : com.alibaba.nacos.client.naming.backups.FailoverReactor do shutdown begin
+2026-06-23T12:56:51.256+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : com.alibaba.nacos.client.naming.backups.FailoverReactor do shutdown stop
+2026-06-23T12:56:51.256+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : com.alibaba.nacos.client.naming.cache.ServiceInfoHolder do shutdown stop
+2026-06-23T12:56:51.256+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : com.alibaba.nacos.client.naming.remote.NamingClientProxyDelegate do shutdown begin
+2026-06-23T12:56:51.256+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : com.alibaba.nacos.client.naming.core.ServiceInfoUpdateService do shutdown begin
+2026-06-23T12:56:51.256+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : com.alibaba.nacos.client.naming.core.ServiceInfoUpdateService do shutdown stop
+2026-06-23T12:56:51.256+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : com.alibaba.nacos.client.naming.core.ServerListManager do shutdown begin
+2026-06-23T12:56:51.256+08:00  WARN 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : [NamingHttpClientManager] Start destroying NacosRestTemplate
+2026-06-23T12:56:51.256+08:00  WARN 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : [NamingHttpClientManager] Destruction of the end
+2026-06-23T12:56:51.256+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : com.alibaba.nacos.client.naming.core.ServerListManager do shutdown stop
+2026-06-23T12:56:51.256+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : com.alibaba.nacos.client.naming.remote.http.NamingHttpClientProxy do shutdown begin
+2026-06-23T12:56:51.256+08:00  WARN 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : [NamingHttpClientManager] Start destroying NacosRestTemplate
+2026-06-23T12:56:51.256+08:00  WARN 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : [NamingHttpClientManager] Destruction of the end
+2026-06-23T12:56:51.256+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : com.alibaba.nacos.client.naming.remote.http.NamingHttpClientProxy do shutdown stop
+2026-06-23T12:56:51.256+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : Shutdown naming grpc client proxy for  uuid->43f8f240-39f8-4179-b213-7bcebcb71fa2
+2026-06-23T12:56:51.256+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : Shutdown grpc redo service executor java.util.concurrent.ScheduledThreadPoolExecutor@1f69aea3[Running, pool size = 1, active threads = 0, queued tasks = 1, completed tasks = 152]
+2026-06-23T12:56:51.256+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+2026-06-23T12:56:51.256+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@3c15e13b[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+2026-06-23T12:56:51.256+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1782190233099_192.168.228.1_51128
+2026-06-23T12:56:51.257+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@2a562da5[Running, pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 137]
+2026-06-23T12:56:51.257+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : shutdown and remove naming rpc client  for uuid ->43f8f240-39f8-4179-b213-7bcebcb71fa2
+2026-06-23T12:56:51.257+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] c.a.n.c.a.r.identify.CredentialWatcher   : [null] CredentialWatcher is stopped
+2026-06-23T12:56:51.257+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] c.a.n.c.a.r.identify.CredentialService   : [null] CredentialService is freed
+2026-06-23T12:56:51.257+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.nacos.client.naming          : com.alibaba.nacos.client.naming.remote.NamingClientProxyDelegate do shutdown stop
+2026-06-23T12:56:51.258+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closing ...
+2026-06-23T12:56:51.264+08:00 DEBUG 13908 --- [base-service] [SpringApplicationShutdownHook] druid.sql.Statement                      : {conn-10005, pstmt-20006} closed
+2026-06-23T12:56:51.265+08:00  INFO 13908 --- [base-service] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} closed

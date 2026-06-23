@@ -19,7 +19,7 @@ management:
   endpoints:
     web:
       exposure:
-        include: health,info
+        include: health,info,cache-status,rate-limit-status
   endpoint:
     health:
       show-details: when-authorized

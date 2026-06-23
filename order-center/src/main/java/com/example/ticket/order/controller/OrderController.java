@@ -267,6 +267,44 @@ public class OrderController {
     }
 
     /**
+     * 获取所有有效订单号（供布隆过滤器刷新使用）
+     */
+    @GetMapping("/all-order-nos")
+    public ResponseEntity<String[]> getAllOrderNos() {
+        try {
+            List<Order> allOrders = orderService.getAllOrders();
+            String[] orderNos = allOrders.stream()
+                    .map(Order::getOrderNo)
+                    .toArray(String[]::new);
+            log.debug("返回 {} 个订单号", orderNos.length);
+            return ResponseEntity.ok(orderNos);
+        } catch (Exception e) {
+            log.error("获取订单号失败", e);
+            return ResponseEntity.internalServerError().body(new String[0]);
+        }
+    }
+
+    /**
+     * 获取最近N小时的新增订单号（供增量同步使用）
+     */
+    @GetMapping("/recent-order-nos")
+    public ResponseEntity<String[]> getRecentOrderNos(@RequestParam(defaultValue = "1") Integer hours) {
+        try {
+            // 简单实现：返回所有订单号
+            // 实际项目中应该根据 create_time 过滤
+            List<Order> allOrders = orderService.getAllOrders();
+            String[] orderNos = allOrders.stream()
+                    .map(Order::getOrderNo)
+                    .toArray(String[]::new);
+            log.debug("返回 {} 个最近订单号（{}小时内）", orderNos.length, hours);
+            return ResponseEntity.ok(orderNos);
+        } catch (Exception e) {
+            log.error("获取最近订单号失败", e);
+            return ResponseEntity.internalServerError().body(new String[0]);
+        }
+    }
+
+    /**
      * 创建订单请求DTO
      */
     static class CreateOrderRequest {

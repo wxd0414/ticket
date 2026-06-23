@@ -41,6 +41,18 @@
             <version>1.2.20</version>
         </dependency>
         
+        <!-- Redis热点缓存 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-data-redis</artifactId>
+        </dependency>
+        
+        <!-- Caffeine本地缓存 -->
+        <dependency>
+            <groupId>com.github.ben-manes.caffeine</groupId>
+            <artifactId>caffeine</artifactId>
+        </dependency>
+        
         <!-- Nacos服务注册与发现 -->
         <dependency>
             <groupId>com.alibaba.cloud</groupId>
